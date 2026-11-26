@@ -202,10 +202,10 @@ public class PriorityQueue {
 
     // TODO:
     public boolean demote(String name){
+        if(headNode == null || name == null || getSize()<0){
+            return false;
+        }
 
-        /**
-         * IMPLEMENT THIS METHOD
-         */
 
         return true;
     }
@@ -221,6 +221,9 @@ public class PriorityQueue {
         priorityQueue.printQueue();
 
         priorityQueue.promote("C1");
+        priorityQueue.promote("C1");
+
+        priorityQueue.printQueue();
     }
 }
 
